@@ -12,7 +12,7 @@ import { persistStore } from 'redux-persist';
 
 import { useColorScheme } from '../hooks/useColorScheme';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { Platform, StatusBar } from 'react-native';
+import { LogBox, Platform, StatusBar } from 'react-native';
 import { Colors } from '../constants/Colors';
 
 import { store } from '../redux/store/store';
@@ -23,6 +23,7 @@ import Toast from 'react-native-toast-message';
 import { useTranslation } from 'react-i18next';
 import { checkIfUserExists } from '../redux/slices/accountSlice';
 
+// LogBox.ignoreAllLogs()
 // Prevent the splash screen from auto-hiding before asset loading is complete.
 //SplashScreen.preventAutoHideAsync();
 store.dispatch(checkOnboardingStatus())
