@@ -68,10 +68,9 @@ export default {
         { 
           android: 
           { 
-            compileSdkVersion: 35, 
+            compileSdkVersion: 36, 
             targetSdkVersion: 36, 
-            buildToolsVersion: '35.0.0', 
-            kotlinVersion: '1.9.25', 
+            buildToolsVersion: '36.0.0', 
           }, 
         }
       ],
