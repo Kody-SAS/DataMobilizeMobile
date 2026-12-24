@@ -4,7 +4,7 @@ export default {
   expo: {
     name: "Data Mobilize",
     slug: "DataMobilize",
-    version: "1.0.14",
+    version: "1.0.15",
     orientation: "portrait",
     icon: "./assets/images/applogo.png",
     scheme: "myapp",
@@ -23,7 +23,7 @@ export default {
         foregroundImage: "./assets/images/applogo.png",
         backgroundColor: "#ffffff"
       },
-      versionCode: 15,
+      versionCode: 16,
       package: "com.kody.datamobilize",
       config: {
         googleMaps: {
@@ -69,7 +69,7 @@ export default {
           android: 
           { 
             compileSdkVersion: 35, 
-            targetSdkVersion: 34, 
+            targetSdkVersion: 36, 
             buildToolsVersion: '35.0.0', 
             kotlinVersion: '1.9.25', 
           }, 
