@@ -17,7 +17,6 @@ web-build/
 .env.production
 .env.development
 
-package-lock.json
 yarn.lock
 
 AndroidManifest.xml
